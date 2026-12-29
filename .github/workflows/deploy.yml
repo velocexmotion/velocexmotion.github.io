@@ -1,0 +1,54 @@
+name: Deploy Velocex documentation
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  build:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: velocex-website
+      - name: Check out the Velocex package source
+        uses: actions/checkout@v4
+        with:
+          repository: LoonCodeHunter/velocex
+          ref: main
+          path: velocex
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            velocex-website/package-lock.json
+            velocex/package-lock.json
+      - uses: actions/configure-pages@v5
+      - name: Install package dependencies
+        working-directory: velocex
+        run: npm ci
+      - name: Build package distribution
+        working-directory: velocex
+        run: npm run build
+      - name: Install website dependencies
+        working-directory: velocex-website
+        run: npm ci
+      - name: Build static website
+        working-directory: velocex-website
+        env:
+          SITE_URL: https://velocexmotion.github.io/
+          PACKAGE_REPOSITORY_URL: https://github.com/LoonCodeHunter/velocex
+        run: npm test
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: velocex-website/dist
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,6 @@
+[
+  { "path": "/cli/", "pageId": "cli", "title": "CLI", "summary": "Initialize projects, configure integrations, and inspect package capabilities." },
+  { "path": "/about/", "pageId": "about", "title": "About Velocex", "summary": "A small coordination layer that works with the tools you already use." },
+  { "path": "/roadmap/", "pageId": "roadmap", "title": "Roadmap", "summary": "Planned work and compatibility gates, clearly separated from shipped features." },
+  { "path": "/versions/", "pageId": "versions", "title": "Versions", "summary": "Release history and compatibility notes for Velocex." }
+]

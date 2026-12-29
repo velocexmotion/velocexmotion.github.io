@@ -1,0 +1,15 @@
+# Velocex
+
+Velocex is a modular JavaScript and TypeScript interoperability toolkit. It coordinates reactive signals, mathematical utilities, finite-dimensional dense and sparse vectors, physics, motion sequences, animation drivers and adapters for external ecosystems.
+
+- Version: 0.1.0
+- Package source: https://github.com/LoonCodeHunter/velocex
+- Documentation: ./
+- API reference: ./#docs/api
+- Architecture: ./#docs/architecture
+- Website: https://velocexmotion.github.io/
+- Package source repository: https://github.com/LoonCodeHunter/velocex
+
+Core runtime dependencies: zero. Optional integrations are supplied by the application and are not bundled into the core.
+
+Compatibility notes: React, React DOM, React Aria and third-party animation engines are bridged only when the application supplies their installed namespace or a conforming driver. Capability detection reports the exports actually present; it does not certify every package version.

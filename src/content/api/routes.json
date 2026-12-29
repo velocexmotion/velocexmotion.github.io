@@ -1,0 +1,11 @@
+[
+  { "path": "/api/modules/", "pageId": "api", "view": "modules", "title": "API modules", "summary": "Browse every supported package import and its purpose." },
+  { "path": "/api/functions/", "pageId": "api", "view": "functions", "title": "Functions", "summary": "Search function declarations across the public API." },
+  { "path": "/api/classes/", "pageId": "api", "view": "classes", "title": "Classes", "summary": "Search public class declarations." },
+  { "path": "/api/interfaces/", "pageId": "api", "view": "interfaces", "title": "Interfaces", "summary": "Search public interface declarations." },
+  { "path": "/api/types/", "pageId": "api", "view": "types", "title": "Types", "summary": "Search type aliases, enums, and exported declaration records." },
+  { "path": "/apis/modules/", "pageId": "api", "view": "modules", "title": "API modules", "summary": "Browse every supported package import and its purpose." },
+  { "path": "/apis/react/", "pageId": "react", "title": "React API", "summary": "Use the optional React hooks and lifecycle bridge." },
+  { "path": "/apis/react-dom/", "pageId": "react-dom", "title": "React DOM API", "summary": "Use the React DOM namespace bridge without replacing the renderer." },
+  { "path": "/apis/react-aria/", "pageId": "react-aria", "title": "React Aria API", "summary": "Coordinate React Aria interaction state while preserving accessibility semantics." }
+]
