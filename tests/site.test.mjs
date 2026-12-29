@@ -111,6 +111,15 @@ test('GitHub Pages deployment remains manual and checks out the package sibling'
   assert.match(workflow, /path: velocex/u);
 });
 
+test('website CI checks out and builds the sibling package before site tests', async () => {
+  const workflow = await read('.github/workflows/ci.yml');
+  assert.match(workflow, /repository: LoonCodeHunter\/velocex/u);
+  assert.match(workflow, /path: velocex-website/u);
+  assert.match(workflow, /path: velocex/u);
+  assert.match(workflow, /working-directory: velocex[\s\S]*?run: npm run build/u);
+  assert.match(workflow, /working-directory: velocex-website[\s\S]*?run: npm test/u);
+});
+
 test('application source does not evaluate arbitrary code', async () => {
   const source = await read('src/main.ts');
   assert.doesNotMatch(source, /(?:\beval\s*\(|new\s+Function\s*\()/u);
