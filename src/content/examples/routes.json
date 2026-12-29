@@ -1,0 +1,4 @@
+[
+  { "path": "/examples/", "pageId": "examples", "title": "Examples", "summary": "Copyable examples for state, motion, adapters, and numerical data." },
+  { "path": "/playground/", "pageId": "playground", "title": "Playground", "summary": "Try predefined Velocex examples against the real package." }
+]

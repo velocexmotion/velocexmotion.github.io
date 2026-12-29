@@ -1,0 +1,11 @@
+[
+  { "path": "/learn/installation/", "pageId": "install", "title": "Installation", "summary": "Install Velocex and select only the optional integrations your app uses." },
+  { "path": "/learn/quick-start/", "pageId": "quickstart", "title": "Quick start", "summary": "Create a signal, derive a value, and use a vector." },
+  { "path": "/learn/reactive-state/", "pageId": "reactive", "title": "Reactive state", "summary": "Signals and explicit computed values with deterministic cleanup." },
+  { "path": "/learn/vectors/", "pageId": "vectors", "title": "Vectors", "summary": "Dense and sparse finite-dimensional numerical data." },
+  { "path": "/learn/motion/", "pageId": "motion", "title": "Motion", "summary": "Coordinate native animation drivers, variations, sequences, and timelines." },
+  { "path": "/learn/physics/", "pageId": "physics", "title": "Physics", "summary": "Springs, kinematics, forces, and velocity tracking." },
+  { "path": "/learn/adapters/", "pageId": "adapters", "title": "Adapters", "summary": "Connect installed libraries through capabilities and explicit lifecycles." },
+  { "path": "/learn/variations/", "pageId": "variations", "title": "Variations", "summary": "Describe reusable, immutable visual states." },
+  { "path": "/learn/sequences/", "pageId": "sequences", "title": "Sequences", "summary": "Compose animation and asynchronous tasks with cancellation." }
+]

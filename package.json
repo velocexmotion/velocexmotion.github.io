@@ -1,0 +1,28 @@
+{
+  "name": "velocex-website",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Official Velocex developer documentation website",
+  "velocexVersion": "0.1.0",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run docs:api && npm run typecheck && node scripts/generate-llms-full.mjs && vite build && node scripts/generate-routes.mjs",
+    "preview": "vite preview",
+    "test": "npm run build && node scripts/run-tests.mjs",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "docs:api": "node scripts/generate-api-reference.mjs",
+    "check": "npm test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "vite": "^6.4.1"
+  },
+  "dependencies": {
+    "velocex": "file:../velocex"
+  }
+}

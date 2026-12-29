@@ -1,0 +1,8 @@
+[
+  { "path": "/integrations/react/", "pageId": "react", "title": "React", "summary": "Optional hooks and bridges that respect React's lifecycle." },
+  { "path": "/integrations/react-dom/", "pageId": "react-dom", "title": "React DOM", "summary": "Keep client, server, and static renderer namespaces distinct." },
+  { "path": "/integrations/react-aria/", "pageId": "react-aria", "title": "React Aria", "summary": "Preserve accessible semantics while coordinating application state." },
+  { "path": "/integrations/motion/", "pageId": "motion-engines", "title": "Motion", "summary": "Bring an explicit, tested driver for Motion or Framer Motion." },
+  { "path": "/integrations/gsap/", "pageId": "motion-engines", "title": "GSAP", "summary": "Connect GSAP with an application-owned motion driver." },
+  { "path": "/integrations/react-spring/", "pageId": "motion-engines", "title": "React Spring", "summary": "Keep React Spring lifecycle and hooks application-owned." }
+]
