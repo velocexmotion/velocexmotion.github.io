@@ -10,30 +10,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with:
-          path: velocex-website
-      - name: Check out the Velocex package source
-        uses: actions/checkout@v4
-        with:
-          repository: LoonCodeHunter/velocex
-          ref: main
-          path: velocex
       - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
-          cache-dependency-path: |
-            velocex-website/package-lock.json
-            velocex/package-lock.json
-      - name: Install package dependencies
-        working-directory: velocex
-        run: npm ci
-      - name: Build package distribution
-        working-directory: velocex
-        run: npm run build
-      - name: Install website dependencies
-        working-directory: velocex-website
-        run: npm ci
-      - name: Build and test website
-        working-directory: velocex-website
-        run: npm test
+          cache-dependency-path: package-lock.json
+      - run: npm ci
+      - run: npm test
